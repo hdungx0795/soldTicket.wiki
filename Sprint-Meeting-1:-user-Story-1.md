@@ -49,7 +49,7 @@ Nhạy cảm chữ hoa – chữ thường ($name khác $Name).
 * Cấu trúc điều khiển
 
 
-1.3 Cấu trúc IF-ELSE.
+### 1.3 Cấu trúc IF-ELSE.
 ```
 if ($age >= 18) {
   echo "Người lớn";
@@ -58,7 +58,7 @@ if ($age >= 18) {
 }
 
 ```
-1.4 Vòng lặp.
+### 1.4 Vòng lặp.
 
 // For
 ```
@@ -67,6 +67,11 @@ for ($i=1; $i<=5; $i++) {
 }
 
 ```
-1.5 Vai trò của PHP trong phát triển ứng dụng Web
+### 1.5 Vai trò của PHP trong phát triển ứng dụng Web
+1. Xử lý Logic Phía Máy Chủ (Server-Side Logic)
+2. Tương tác với Cơ sở Dữ liệu (Database Interaction)
+3. Hỗ trợ Bảo mật
+4. Xử lý Tập tin và Mạng
+5. Phát triển Nền tảng và Framework
 
 
