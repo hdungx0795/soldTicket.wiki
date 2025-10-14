@@ -4,8 +4,8 @@
 composer create-project --prefer-dist laravel/laravel MyWeb
 
 ```
+<img width="304" height="892" alt="image" src="https://github.com/user-attachments/assets/a88606d9-a321-4d70-9861-926fbb741b7d" />
 
-![alt](https://github.com/buivandai05/MyWeb/blob/main/acsset/image/myWeb.png)
 
 # Tìm hiểu myWEb
 
