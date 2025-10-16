@@ -9,15 +9,16 @@
 * Dễ mở rộng (thêm trường meta dạng JSON để lưu dữ liệu tùy biến).  
 *  Bảo mật bằng sanctum (hoặc passport), có thể áp dụng middleware/authorization. 
 
-Miêu tả (What is it ?) 
-+ Code 
-+ Demo (Screenshot) 
+## Demo code 
+<img width="1420" height="393" alt="image" src="https://github.com/user-attachments/assets/39d4b7bb-3976-4d55-92b2-c59449653b33" />
+
 
 # User Story 15 :APT Controller  
 ## 📝 Miêu tả (What is it ?)
 
-#### APT Controller là thành phần chịu trách nhiệm xử lý các yêu cầu liên quan đến dữ liệu sân bay (Airport) trong hệ thống.
-Nó đảm nhận vai trò kết nối giữa tầng giao diện (Frontend) và tầng dịch vụ (Service/Model), đảm bảo dữ liệu được lấy, thêm, sửa, xóa đúng quy trình.  
+#### API Controller là một phiên bản "tinh gọn" của Controller thông thường. 
+ Nó tập trung hoàn toàn vào việc xử lý logic nghiệp vụ và trả về dữ liệu thô (JSON), không quan tâm đến giao diện (View). 
+ Nó đảm nhận vai trò kết nối giữa tầng giao diện (Frontend) và tầng dịch vụ (Service/Model), đảm bảo dữ liệu được lấy, thêm, sửa, xóa đúng quy trình.  
 ** Chức năng **  
 * Lấy danh sách tất cả các sân bay.
 
@@ -29,6 +30,7 @@ Nó đảm nhận vai trò kết nối giữa tầng giao diện (Frontend) và 
 
 * Trả về dữ liệu dưới dạng JSON cho client.  
 
+## Demo code
+<img width="956" height="744" alt="image" src="https://github.com/user-attachments/assets/81408d53-c30e-4968-bd8b-14a1f7cd5fbd" />
 
-+ code
-Demo (Screenshot) 
+
