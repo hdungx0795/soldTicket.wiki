@@ -13,7 +13,22 @@ Miêu tả (What is it ?)
 + Code 
 + Demo (Screenshot) 
 
-User Story 15 :APT Controller  
-+ Miêu tả (What is  it ?)
+# User Story 15 :APT Controller  
+## 📝 Miêu tả (What is it ?)
+
+#### APT Controller là thành phần chịu trách nhiệm xử lý các yêu cầu liên quan đến dữ liệu sân bay (Airport) trong hệ thống.
+Nó đảm nhận vai trò kết nối giữa tầng giao diện (Frontend) và tầng dịch vụ (Service/Model), đảm bảo dữ liệu được lấy, thêm, sửa, xóa đúng quy trình.  
+** Chức năng **  
+* Lấy danh sách tất cả các sân bay.
+
+* Thêm mới thông tin sân bay.
+
+* Cập nhật thông tin sân bay.
+
+* Xóa sân bay theo mã định danh.
+
+* Trả về dữ liệu dưới dạng JSON cho client.  
+
+
 + code
 Demo (Screenshot) 
